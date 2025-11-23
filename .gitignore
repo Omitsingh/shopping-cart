@@ -1,0 +1,14 @@
+# Go
+bin/
+*.exe
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Env files
+.env
+
+# Logs
+*.log
