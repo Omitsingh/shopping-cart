@@ -1,0 +1,56 @@
+.navbar {
+    background: #667eea;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.navbar-user {
+    flex: 1;
+    text-align: center;
+}
+
+.navbar-user span {
+    font-size: 16px;
+}
+
+.navbar-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.navbar-actions button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-cart {
+    background: #fbbf24;
+    color: #000;
+}
+
+.btn-cart:hover {
+    background: #f59e0b;
+}
+
+.btn-orders {
+    background: #10b981;
+    color: white;
+}
+
+.btn-orders:hover {
+    background: #059669;
+}

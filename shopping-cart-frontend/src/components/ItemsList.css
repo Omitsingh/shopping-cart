@@ -1,0 +1,146 @@
+.items-container {
+    min-height: 100vh;
+    background: #f3f4f6;
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-size: 24px;
+    color: #667eea;
+}
+
+.checkout-section {
+    padding: 20px;
+    text-align: center;
+    background: white;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.btn-checkout {
+    padding: 15px 40px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-checkout:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.item-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.item-image {
+    height: 200px;
+    background: #f9fafb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder-image {
+    font-size: 80px;
+}
+
+.item-details {
+    padding: 20px;
+}
+
+.item-details h3 {
+    margin: 0 0 10px 0;
+    color: #1f2937;
+    font-size: 20px;
+}
+
+.item-description {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 0 0 10px 0;
+    min-height: 40px;
+}
+
+.item-category {
+    color: #667eea;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0 0 15px 0;
+}
+
+.item-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.item-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #059669;
+}
+
+.item-stock {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.btn-add-cart {
+    width: 100%;
+    padding: 12px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-add-cart:hover:not(:disabled) {
+    background: #5568d3;
+}
+
+.btn-add-cart:disabled {
+    background: #d1d5db;
+    cursor: not-allowed;
+}
